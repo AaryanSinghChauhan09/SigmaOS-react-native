@@ -26,3 +26,36 @@ pub fn run_backend(name: &str, args: &[OsString]) -> std::io::Result<Option<Exit
         None => Ok(None),
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn find_backend_returns_none_for_missing_binary() {
+        // Arrange — a name that cannot exist on PATH or sbin dirs
+        // Act
+        let found = find_backend("sigmaos-definitely-missing-binary-xyz");
+        // Assert
+        assert!(found.is_none());
+    }
+
+    #[test]
+    fn find_backend_finds_common_binary() {
+        // Arrange — ls exists on every Linux CI runner
+        // Act
+        let found = find_backend("ls");
+        // Assert
+        assert!(found.is_some());
+    }
+
+    #[test]
+    fn run_backend_missing_returns_ok_none() {
+        // Arrange
+        let args: Vec<OsString> = vec![];
+        // Act
+        let res = run_backend("sigmaos-definitely-missing-binary-xyz", &args);
+        // Assert — missing backend is not an error, just None
+        assert!(matches!(res, Ok(None)));
+    }
+}
