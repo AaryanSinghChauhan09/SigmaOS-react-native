@@ -3,10 +3,11 @@ name = "sigmaos_react_native"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications"
+description = "SigmaOS react-native component - backend dispatch"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-react-native"
 
 [lib]
+name = "react_native"
 path = "src/lib.rs"
 
 [dependencies]
