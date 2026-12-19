@@ -1,6 +1,6 @@
 ---
 name: sigmaos-react-native-maintenance
-description: Maintain SigmaOS-react-native (ui-framework): Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications
+description: "Maintain SigmaOS-react-native (ui-framework): Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications"
 ---
 
 # SigmaOS-react-native Maintenance & Parity Skill
