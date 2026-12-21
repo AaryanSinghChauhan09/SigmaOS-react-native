@@ -4,7 +4,7 @@ Cross-platform UI bridge: component tree model, style resolution, and native mes
 
 ## Overview
 
-`SigmaOS-react-native` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-react-native` — Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
