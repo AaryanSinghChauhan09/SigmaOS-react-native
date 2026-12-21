@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-react-native
 - **Description:** Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications
-- **Implementation:** Rust crate — 3 source file(s), ~525 LOC
+- **Implementation:** Rust — 3 source file(s), ~525 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
