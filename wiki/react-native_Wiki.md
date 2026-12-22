@@ -6,7 +6,7 @@ Cross-platform UI bridge: component tree model, style resolution, and native mes
 
 SigmaOS-react-native is a SigmaOS component. **Kind:** service · **Category:** ui-framework
 
-**Provides:** `ui-framework` `component-model`
+**Provides:** `ui-framework`, `component-model`
 
 **Depends on:** (none)
 
