@@ -4,7 +4,7 @@
 - **Kind:** service
 - **Language:** Rust · **Maturity:** Beta
 - **Implementation:** Rust crate — 3 source file(s), ~525 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `ui-framework`, `component-model`
 
 ## CLI
