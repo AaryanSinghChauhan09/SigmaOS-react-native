@@ -8,6 +8,7 @@ kind = "service"
 version = "0.1.0"
 format = "cargo"
 id = "sigmaos-react-native"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications"
 
